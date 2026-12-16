@@ -1,0 +1,136 @@
+{
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।",
+      "published_at": "09:45:00",
+      "is_read": false
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।",
+      "published_at": "11:59:59",
+      "is_read": true
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "16:00:01",
+      "is_read": false
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "17:30:00",
+      "is_read": true
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।",
+      "published_at": "19:00:00",
+      "is_read": true,
+      "attachment_url": "https://example.edu/recordings/english-live-05",
+      "attachment_label_en": "Watch recording",
+      "attachment_label_bn": "রেকর্ডিং দেখুন"
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার রুটিন প্রকাশিত হয়েছে",
+      "body_en": "The final term exam routine for all Science and Commerce sections is now published. Check room assignments and reporting times before exam day.",
+      "body_bn": "বিজ্ঞান ও বাণিজ্য বিভাগের চূড়ান্ত পরীক্ষার রুটিন প্রকাশিত হয়েছে। পরীক্ষার আগে কক্ষ নম্বর ও উপস্থিতির সময় দেখে নিন।",
+      "published_at": "08:30:00",
+      "is_read": false,
+      "attachment_url": "https://example.edu/notices/final-exam-routine.pdf",
+      "attachment_label_en": "Exam routine PDF",
+      "attachment_label_bn": "পরীক্ষার রুটিন পিডিএফ"
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "New live class added",
+      "title_bn": "নতুন লাইভ ক্লাস যুক্ত হয়েছে",
+      "body_en": "An extra Higher Math problem-solving session has been scheduled for Friday at 7 PM. Join from the live classes tab.",
+      "body_bn": "শুক্রবার সন্ধ্যা ৭টায় উচ্চতর গণিতের একটি অতিরিক্ত সমস্যা সমাধান লাইভ ক্লাস যুক্ত করা হয়েছে। লাইভ ক্লাস ট্যাব থেকে যোগ দিন।",
+      "published_at": "10:15:00",
+      "is_read": false,
+      "attachment_url": "https://example.edu/live/higher-math-session",
+      "attachment_label_en": "Class link",
+      "attachment_label_bn": "ক্লাস লিংক"
+    },
+    {
+      "id": "n_008",
+      "category": "general",
+      "title_en": "Fee reminder",
+      "title_bn": "বেতন পরিশোধের স্মারক",
+      "body_en": "Monthly tuition fee for December is due by the 20th. Please complete payment through the student portal to avoid late fees.",
+      "body_bn": "ডিসেম্বর মাসের টিউশন ফি ২০ তারিখের মধ্যে পরিশোধ করতে হবে। বিলম্ব ফি এড়াতে স্টুডেন্ট পোর্টালের মাধ্যমে পরিশোধ করুন।",
+      "published_at": "12:20:00",
+      "is_read": false
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Physics quiz syllabus",
+      "title_bn": "পদার্থবিজ্ঞান কুইজের সিলেবাস",
+      "body_en": "Next week's Physics short quiz will cover Chapters 4 and 5 (Work, Energy, and Power) including numerical examples from the workbook.",
+      "body_bn": "আগামী সপ্তাহের পদার্থবিজ্ঞান কুইজে অধ্যায় ৪ ও ৫ (কাজ, শক্তি ও ক্ষমতা) এবং ওয়ার্কবুকের গাণিতিক উদাহরণ অন্তর্ভুক্ত থাকবে।",
+      "published_at": "13:45:00",
+      "is_read": true
+    },
+    {
+      "id": "n_010",
+      "category": "classes",
+      "title_en": "Chemistry lab group change",
+      "title_bn": "রসায়ন ল্যাব গ্রুপ পরিবর্তন",
+      "body_en": "Batch B students will attend the Chemistry practical lab in Room 204 instead of Room 201 starting this Wednesday.",
+      "body_bn": "ব্যাচ বি-এর শিক্ষার্থীরা এই বুধবার থেকে কক্ষ ২০১-এর পরিবর্তে কক্ষ ২০৪-এ রসায়ন ব্যবহারিক ক্লাস করবে।",
+      "published_at": "14:50:00",
+      "is_read": true
+    },
+    {
+      "id": "n_011",
+      "category": "general",
+      "title_en": "Parent-teacher meeting",
+      "title_bn": "অভিভাবক-শিক্ষক সভা",
+      "body_en": "The quarterly parent-teacher review meeting will be held online this Saturday between 11 AM and 2 PM. Slot details have been emailed.",
+      "body_bn": "ত্রৈমাসিক অভিভাবক-শিক্ষক পর্যালোচনা সভা এই শনিবার সকাল ১১টা থেকে দুপুর ২টা পর্যন্ত অনলাইনে অনুষ্ঠিত হবে।",
+      "published_at": "15:10:00",
+      "is_read": false
+    },
+    {
+      "id": "n_012",
+      "category": "exams",
+      "title_en": "Scholarship form deadline",
+      "title_bn": "বৃত্তির ফরম জমার শেষ তারিখ",
+      "body_en": "Students eligible for the merit scholarship must submit the verification form before Thursday 5 PM.",
+      "body_bn": "মেধা বৃত্তির জন্য যোগ্য শিক্ষার্থীদের বৃহস্পতিবার বিকাল ৫টার আগে যাচাইকরণ ফরম জমা দিতে হবে।",
+      "published_at": "18:05:00",
+      "is_read": true,
+      "attachment_url": "https://example.edu/forms/merit-scholarship",
+      "attachment_label_en": "Open form",
+      "attachment_label_bn": "ফরম খুলুন"
+    }
+  ]
+}
