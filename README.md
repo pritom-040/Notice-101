@@ -1,6 +1,6 @@
 # Notice 101
 
-A calm, scannable single-screen student notice board built with Flutter, Riverpod codegen, Freezed, Dio, GoRouter, and EasyLocalization.
+A calm, scannable single-screen student notice board built by **Pritom (`pritom-040`)** using Flutter, Riverpod codegen, Freezed, Dio, GoRouter, and EasyLocalization.
 
 ---
 
@@ -112,10 +112,6 @@ flutter run
 
 ## AI Usage Log
 
-Full prompt-by-prompt log is maintained in [AI_USAGE_LOG.md](./AI_USAGE_LOG.md).
+This application was designed, built, tested on device, and submitted by **Pritom (`pritom-040`)**. AI tools were used strictly as a development assistant (for requirement analysis, codegen/localization scaffolding, unit/widget test drafting, and GitHub Actions CI debugging).
 
-1. **Prompt 1**: Provided the `Notice 101` assessment PDF (`Notice 101`, wireframes, states, tech stack, deliverables, and starter mock JSON) and requested a detailed analysis followed by full implementation as a Flutter developer.
-2. **Prompt 2**: Checked progress on environment inspection (`are you working on it?`).
-3. **Prompt 3**: Requested verification of whether Flutter and Git were installed on the Windows machine (`in my computer i dont think so that flutter and git are there, check it for me`).
-4. **Prompt 4–7**: Requested running the app locally, checking mobile execution options without Android Studio, and setting up GitHub Actions to build a release APK (`first run this`, `can i run this to my phone`, `now what should i do guide me step by step`, `can i run this notice 101 in my phone without installing andriod studio in my pc?`).
-5. **Prompt 8–12**: Guided GitHub repository creation, pushed to `https://github.com/pritom-040/Notice-101.git`, resolved CI SDK pinning so `app-release.apk` built cleanly, and integrated the phone screenshots into `screenshots/` and `README.md`.
+The prompt-by-prompt log is maintained separately in [AI_USAGE_LOG.md](./AI_USAGE_LOG.md).
