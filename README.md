@@ -80,10 +80,26 @@ flutter run
 
 ---
 
+## Screenshots (Captured on Android Phone)
+
+| Notices List | Notice Opened (In Place) | Save Failed (Rollback) |
+| :---: | :---: | :---: |
+| ![Notices List](screenshots/01_notices_list.png) | ![Notice Opened](screenshots/02_notice_opened_in_place.png) | ![Save Failed Rollback](screenshots/04_save_failed_rollback.png) |
+
+| Empty State | All Marked Read | Error State (Light) | Error State (Bangla / Dark) |
+| :---: | :---: | :---: | :---: |
+| ![Empty State](screenshots/06_empty_state.png) | ![All Marked Read](screenshots/07_all_marked_read.png) | ![Error State Light](screenshots/09_error_state_light.png) | ![Error State Bangla Dark](screenshots/10_error_state_bangla_dark.png) |
+
+| Debug: Fail Save Once | Debug: Simulate Empty | Debug: Fail Load Once |
+| :---: | :---: | :---: |
+| ![Debug Fail Save](screenshots/03_debug_fail_save.png) | ![Debug Simulate Empty](screenshots/05_debug_simulate_empty.png) | ![Debug Fail Load](screenshots/08_debug_fail_load.png) |
+
+---
+
 ## What Was Cut / Deferred
 - Real remote HTTP backend (mock JSON + `Dio` adapter used as specified).
-- Phone-device screenshots and 30-second screen recording (no Android emulator or physical phone was attached in the development environment; capture directly from `flutter run` on a phone/emulator before final submission).
 - Push notifications and notice search bar (kept out to preserve the calm, single-screen wireframe focus).
+- 30-second screen recording & skeleton loading capture (to be attached alongside the repository submission).
 
 ---
 
@@ -101,3 +117,5 @@ Full prompt-by-prompt log is maintained in [AI_USAGE_LOG.md](./AI_USAGE_LOG.md).
 1. **Prompt 1**: Provided the `Notice 101` assessment PDF (`Notice 101`, wireframes, states, tech stack, deliverables, and starter mock JSON) and requested a detailed analysis followed by full implementation as a Flutter developer.
 2. **Prompt 2**: Checked progress on environment inspection (`are you working on it?`).
 3. **Prompt 3**: Requested verification of whether Flutter and Git were installed on the Windows machine (`in my computer i dont think so that flutter and git are there, check it for me`).
+4. **Prompt 4–7**: Requested running the app locally, checking mobile execution options without Android Studio, and setting up GitHub Actions to build a release APK (`first run this`, `can i run this to my phone`, `now what should i do guide me step by step`, `can i run this notice 101 in my phone without installing andriod studio in my pc?`).
+5. **Prompt 8–12**: Guided GitHub repository creation, pushed to `https://github.com/pritom-040/Notice-101.git`, resolved CI SDK pinning so `app-release.apk` built cleanly, and integrated the phone screenshots into `screenshots/` and `README.md`.
