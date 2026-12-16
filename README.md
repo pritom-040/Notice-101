@@ -118,3 +118,6 @@ flutter run
 
 This application was designed, built, tested on device, and submitted by **Pritom (`pritom-040`)**. AI tools were used strictly as a development assistant.
 
+### AI Usage Log
+A prompt-by-prompt summary of AI-assisted engineering tasks is documented in [AI_USAGE_LOG.md](./AI_USAGE_LOG.md).
+
