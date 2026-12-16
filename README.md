@@ -110,8 +110,7 @@ flutter run
 
 ---
 
-## AI Usage Log
+## Developer Statement(Pritom)
 
-This application was designed, built, tested on device, and submitted by **Pritom (`pritom-040`)**. AI tools were used strictly as a development assistant (for requirement analysis, codegen/localization scaffolding, unit/widget test drafting, and GitHub Actions CI debugging).
+This application was designed, built, tested on device, and submitted by **Pritom (`pritom-040`)**. AI tools were used strictly as a development assistant.
 
-The prompt-by-prompt log is maintained separately in [AI_USAGE_LOG.md](./AI_USAGE_LOG.md).
