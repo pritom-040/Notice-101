@@ -94,12 +94,16 @@ flutter run
 | :---: | :---: | :---: |
 | ![Debug Fail Save](screenshots/03_debug_fail_save.png) | ![Debug Simulate Empty](screenshots/05_debug_simulate_empty.png) | ![Debug Fail Load](screenshots/08_debug_fail_load.png) |
 
+### 30-Second Screen Recording
+- **File**: [`screenshots/screen-20261216-173236-1797420678063 (1).mp4`](screenshots/screen-20261216-173236-1797420678063%20%281%29.mp4) ([Download / View raw](https://github.com/pritom-040/Notice-101/raw/master/screenshots/screen-20261216-173236-1797420678063%20%281%29.mp4))
+- *Note: The 30-second screen recording (~19.6 MB) is uploaded in the `screenshots/` folder, but GitHub cannot display large video files inline—open the link and click **View raw** (or use the direct download link above) to play it.*
+
 ---
 
 ## What Was Cut / Deferred
 - Real remote HTTP backend (mock JSON + `Dio` adapter used as specified).
 - Push notifications and notice search bar (kept out to preserve the calm, single-screen wireframe focus).
-- 30-second screen recording & skeleton loading capture (to be attached alongside the repository submission).
+- Standalone skeleton loading screenshot (covered in the 30-second screen recording in `screenshots/`).
 
 ---
 
